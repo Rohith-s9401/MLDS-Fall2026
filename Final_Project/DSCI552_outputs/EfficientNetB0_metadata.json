@@ -1,0 +1,33 @@
+{
+  "model": "EfficientNetB0",
+  "seed": 42,
+  "completed_epochs": 39,
+  "best_epoch": 2,
+  "checkpoint_monitor": "val_accuracy",
+  "checkpoint_mode": "max",
+  "best_validation_accuracy": 0.9338740110397339,
+  "validation_loss_at_best_epoch": 0.23261655867099762,
+  "feature_dimension": 1280,
+  "feature_layer": "top_dropout",
+  "class_names": [
+    "buildings",
+    "desert",
+    "forest",
+    "glacier",
+    "mountain",
+    "sea",
+    "street"
+  ],
+  "batch_size": 32,
+  "resize_size": 256,
+  "image_size": 224,
+  "max_epochs": 50,
+  "min_epochs": 20,
+  "patience": 8,
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.15.1",
+  "training_features": "One augmented view per training image, cached and reused.",
+  "evaluation_features": "Deterministic resize and center crop for all three splits.",
+  "checkpoint_contents": "Classification-head weights only.",
+  "prediction_requirements": "Reconstruct the matching backbone using build_feature_models(model_name), with ImageNet weights, the original penultimate layer, architecture-specific preprocessing, and the recorded image sizes and class order. Use plain_model for inference. Do not load head-only weights into a full image-classification model."
+}

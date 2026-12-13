@@ -1,0 +1,16 @@
+{
+  "selected_model": "ResNet101",
+  "selection_metric": "validation macro-F1",
+  "tie_breaker": "validation accuracy, then model name",
+  "checkpoint_metric": "validation accuracy",
+  "head_weights": "ResNet101_best.weights.h5",
+  "class_names": [
+    "buildings",
+    "desert",
+    "forest",
+    "glacier",
+    "mountain",
+    "sea",
+    "street"
+  ]
+}
